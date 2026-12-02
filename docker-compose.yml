@@ -6,7 +6,7 @@ services:
     hostname: kafka
 
     ports:
-      - "9092:9092"
+      - "9097:9092"
 
     environment:
       # KRaft
